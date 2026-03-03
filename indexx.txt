@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Gianncarlo Martinez - Resume</title>
+</head>
+
+<body>
+
+    <center>
+        <img src="profile.jpg" alt="Profile Picture" width="200">
+    </center>
+
+    <h1 style="text-align:center;">Gianncarlo Martinez</h1>
+
+    <hr>
+
+    <h1>Objective</h1>
+    <p>
+        Motivated Information Technology student seeking an opportunity to apply my technical and analytical skills in a professional environment.
+        Passionate about networking, data analysis, and emerging technologies.
+        Dedicated to continuous learning and contributing to organizational success.
+    </p>
+
+    <hr>
+
+    <h1>Qualification</h1>
+    <ul>
+        <li>Bachelor’s Degree in Information Technology (In Progress)</li>
+        <li>Knowledge of Networking Fundamentals</li>
+        <li>Strong Analytical and Problem-Solving Skills</li>
+        <li>Experience with HTML and Web Development Basics</li>
+    </ul>
+
+    <h1>Job Experience</h1>
+    <table border="1">
+        <tr>
+            <th>Unisono</th>
+            <th>Data Entry Associate</th>
+            <th>2025-2025</th>
+        </tr>
+        <tr>
+            <td>ABC Tech Solutions</td>
+            <td>IT Support Intern</td>
+            <td>2024 - 2025</td>
+        </tr>
+        <tr>
+            <td>XYZ Retail</td>
+            <td>Customer Service Associate</td>
+            <td>2022 - 2024</td>
+        </tr>
+    </table>
+
+    <hr>
+
+    <h1>Projects</h1>
+    <ul>
+        <li>Electric Vehicle Data Analysis Project</li>
+        <li>Network Lab Infrastructure Documentation</li>
+        <li>Personal Resume Webpage using HTML</li>
+    </ul>
+
+    <h1>Tools/Technologies</h1>
+    <ul>
+        <li>JAVA</li>
+        <li>Microsoft Excel</li>
+        <li>Python</li>
+        <li>SAP</li>
+        <li>SQL</li>
+    </ul>
+
+    <hr>
+
+    <h1>Social Media</h1>
+    <p>
+        <a href="https://www.linkedin.com/" target="_blank">LinkedIn</a><br>
+        <a href="https://github.com/" target="_blank">GitHub</a><br>
+        <a href="https://twitter.com/" target="_blank">Twitter</a>
+    </p>
+
+    <h1>References</h1>
+    <ul>
+    <li>Carlos Suarez – Project Manager– Carlosuarez11@gmail.com</li>
+    <li>Wilmar Cantor – Student Major Biotechnology– wilmarCantor43@gmail.com</li>   
+    </ul>
+
+</body>
+</html>
